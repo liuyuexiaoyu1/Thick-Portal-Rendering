@@ -1,6 +1,7 @@
 # gradle
 
 .gradle/
+.worktrees/
 build/
 out/
 classes/

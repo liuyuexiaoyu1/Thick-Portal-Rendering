@@ -9,8 +9,8 @@
             "from": [ 0, 0, 6 ],
             "to": [ 16, 16, 10 ],
             "faces": {
-                "north": { "uv": [ 0, 0, 16, 16 ], "texture": "#portal", "cullface": "north", "shade": false },
-                "south": { "uv": [ 0, 0, 16, 16 ], "texture": "#portal", "cullface": "south", "shade": false },
+                "north": { "uv": [ 0, 0, 16, 16 ], "texture": "#portal", "shade": false },
+                "south": { "uv": [ 0, 0, 16, 16 ], "texture": "#portal", "shade": false },
                 "up":    { "uv": [ 0, 0, 16, 4 ],  "texture": "#portal", "cullface": "up",    "shade": false },
                 "down":  { "uv": [ 0, 0, 16, 4 ],  "texture": "#portal", "cullface": "down",  "shade": false },
                 "east":  { "uv": [ 0, 0, 4, 16 ],  "texture": "#portal", "cullface": "east",  "shade": false },
